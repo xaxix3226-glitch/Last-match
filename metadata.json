@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Boss",
+  "description": "Mobile football manager game with tactical simulation, squad management, transfers, and league championship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
